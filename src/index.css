@@ -1,0 +1,93 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Inter:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-ink: #0b0a09;
+  --color-charcoal: #201d19;
+  --color-paper: #f6f2ea;
+  --color-cream: #fbf8f2;
+  --color-gold: #a9833f;
+  --color-gold-light: #cba75f;
+  --color-gold-dim: #8c6c33;
+  --color-stone: #8b8477;
+  --color-stone-light: #b6b0a3;
+  --color-line: #e2dccc;
+
+  --font-display: "Fraunces", "Georgia", serif;
+  --font-sans: "Inter", "Helvetica Neue", Arial, sans-serif;
+
+  --animate-marquee: marquee 32s linear infinite;
+}
+
+@keyframes marquee {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--color-paper);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background-color: var(--color-gold);
+  color: var(--color-cream);
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-paper);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-stone-light);
+  border-radius: 999px;
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.tracking-wide-label {
+  letter-spacing: 0.22em;
+}
+
+/* Hairline ornament divider - the Darbaar signature mark */
+.darbaar-mark {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+.darbaar-mark::before,
+.darbaar-mark::after {
+  content: "";
+  height: 1px;
+  width: 28px;
+  background: var(--color-gold-dim);
+  opacity: 0.6;
+}
+
+/* Focus visibility for accessibility */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid var(--color-gold);
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
