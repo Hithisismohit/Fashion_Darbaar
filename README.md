@@ -1,5 +1,5 @@
 
-![Image Description]([images/screenshot.png](https://github.com/Hithisismohit/Fashion_Darbaar/blob/main/Screenshot%202026-12-16%20095050.png?raw=true))
+![Image Description](https://github.com/Hithisismohit/Fashion_Darbaar/blob/main/Screenshot%202026-12-16%20095050.png?raw=true)
 # Fashion Darbaar
 
 A premium, fully responsive fashion storefront for a Bhopal-based multi-brand
